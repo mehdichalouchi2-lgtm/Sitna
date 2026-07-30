@@ -1,0 +1,6 @@
+{
+  "name": "WebCrea - Modèles de Sites Web",
+  "description": "Plateforme de sélection et prévisualisation de modèles de sites web professionnels par catégorie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
